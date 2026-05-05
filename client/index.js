@@ -44,7 +44,7 @@ async function fetchSystemSettings(codes) {
 // Run when executed directly
 async function main() {
   // Default codes are valid but not the TASK deliverable—edit below or pass codes on the CLI (see TASK.md).
-  const codes = process.argv.slice(2).length ? process.argv.slice(2) : ['SS0036', 'SS0019'];
+  const codes = process.argv.slice(2).length ? process.argv.slice(2) : ['SS0020', 'SS0021'];
   try {
     const result = await fetchSystemSettings(codes);
     console.log(JSON.stringify(result, null, 2));
